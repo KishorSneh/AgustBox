@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgustBox - Personal Management Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              // Light Theme
+              'primary': '#9A7787',
+              'primary-hover': '#896676',
+              'secondary': '#E4AFB0',
+              'accent': '#FED7BF',
+              'background': '#FCF8F7',
+              'surface': '#FFFFFF',
+              'text-main': '#411D2B',
+              'text-secondary': '#6D5D64',
+              'success': '#16a34a',
+              'success-bg': '#f0fdf4',
+              'danger': '#dc2626',
+              'danger-bg': '#fef2f2',
+              'warning': '#d97706',
+              'warning-bg': '#fffbeb',
+
+              // Dark Theme
+              'dark-primary': '#E4AFB0',
+              'dark-primary-hover': '#D39EA0',
+              'dark-secondary': '#411D2B',
+              'dark-accent': '#2A0A11',
+              'dark-background': '#110E15',
+              'dark-surface': '#18141D',
+              'dark-text-main': '#FED7BF',
+              'dark-text-secondary': '#B0A7B5',
+              'dark-success': '#4ade80',
+              'dark-success-bg': '#14532d',
+              'dark-danger': '#f87171',
+              'dark-danger-bg': '#7f1d1d',
+              'dark-warning': '#fbbf24',
+              'dark-warning-bg': '#92400e',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --scrollbar-track: #F1EAE8;
+        --scrollbar-thumb: #C8B8BF;
+        --scrollbar-thumb-hover: #9A7787;
+      }
+      html.dark {
+        --scrollbar-track: #110E15;
+        --scrollbar-thumb: #411D2B;
+        --scrollbar-thumb-hover: #E4AFB0;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--scrollbar-track);
+      }
+      ::-webkit-scrollbar-thumb {
+        background-color: var(--scrollbar-thumb);
+        border-radius: 10px;
+        border: 2px solid var(--scrollbar-track);
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background-color: var(--scrollbar-thumb-hover);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
